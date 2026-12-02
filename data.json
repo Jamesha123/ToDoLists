@@ -15,22 +15,6 @@
       "createdAt": 1782934315138,
       "items": [
         {
-          "id": "ad1b7548-f710-4d04-b75a-71993094817e",
-          "text": "Wreath Decorations Casa Kevin",
-          "done": false,
-          "createdAt": 1794368729286,
-          "category": "misc",
-          "qty": null
-        },
-        {
-          "id": "a2375057-337d-4766-bc40-78c319c4146b",
-          "text": "Green/brown Ribbon Casa Kevin",
-          "done": false,
-          "createdAt": 1794368744127,
-          "category": "misc",
-          "qty": null
-        },
-        {
           "id": "6cc82535-3b28-4580-95d2-df4f2627c1f9",
           "text": "Body Loofas Casa Kevins",
           "done": false,
@@ -39,43 +23,27 @@
           "qty": null
         },
         {
-          "id": "b687b738-dbb7-4432-b9fd-94edc5ee9f7d",
-          "text": "Diet Coke",
-          "done": true,
-          "createdAt": 1794494417872,
-          "category": "beverages",
+          "id": "4eab96e8-d113-41d8-972f-67d4af1ee8c3",
+          "text": "Rotisserie",
+          "done": false,
+          "createdAt": 1796171720595,
+          "category": "protein",
           "qty": null
         },
         {
-          "id": "eee350e4-e2b3-43e1-99ca-631bc6c727ee",
-          "text": "Hoisin Sauce",
-          "done": true,
-          "createdAt": 1794708299653,
-          "category": "condiments",
+          "id": "0017f6bf-3fc4-4822-a997-3a7e253363f5",
+          "text": "Sour Cream",
+          "done": false,
+          "createdAt": 1796171814416,
+          "category": "c-dairy",
           "qty": null
         },
         {
-          "id": "1ba8d46d-7a6d-4e1a-954e-90f359b54cf9",
-          "text": "Cucumber",
-          "done": true,
-          "createdAt": 1794955857838,
-          "category": "produce",
-          "qty": null
-        },
-        {
-          "id": "72baa0d6-5ada-4d8b-b341-feb6bd03dbf7",
-          "text": "Wings",
-          "done": true,
-          "createdAt": 1794957066936,
-          "category": "c-frozen",
-          "qty": null
-        },
-        {
-          "id": "bba2633b-7fbb-407d-968b-611c8c4bb7fe",
-          "text": "Hot Dog Buns",
-          "done": true,
-          "createdAt": 1794957178301,
-          "category": "bakery",
+          "id": "fd0412c7-5929-424c-aa8b-cd292f378b8e",
+          "text": "Ava’s Food",
+          "done": false,
+          "createdAt": 1796171897398,
+          "category": "ava",
           "qty": null
         }
       ],
@@ -852,6 +820,24 @@
         "name": "White Vinegar",
         "category": "condiments",
         "label": "Seasonings/Condiments"
+      },
+      {
+        "key": "diet coke",
+        "name": "Diet Coke",
+        "category": "beverages",
+        "label": "Beverages"
+      },
+      {
+        "key": "hoisin sauce",
+        "name": "Hoisin Sauce",
+        "category": "condiments",
+        "label": "Seasonings/Condiments"
+      },
+      {
+        "key": "wing",
+        "name": "Wings",
+        "category": "c-frozen",
+        "label": "Frozen"
       }
     ]
   },
@@ -1882,545 +1868,85 @@
   ],
   "activity": [
     {
-      "id": "5c87669e-b6c4-4c5a-8e30-b3c502d888f8",
-      "ts": 1794368601129,
-      "actorId": "3d906a37-3d0d-4cfb-ba0f-145f3e3ae6f6",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Face Wash"
-    },
-    {
-      "id": "200070fd-c860-4e53-9ace-3d19a464b43e",
-      "ts": 1794368603744,
-      "actorId": "3d906a37-3d0d-4cfb-ba0f-145f3e3ae6f6",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "delete",
-      "detail": "Face Wash"
-    },
-    {
-      "id": "2d608f07-7a02-44e7-aa9e-5f8ee1b4e6af",
-      "ts": 1794368621575,
-      "actorId": "3d906a37-3d0d-4cfb-ba0f-145f3e3ae6f6",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Wreath Hanger"
-    },
-    {
-      "id": "e0f3adc4-5f6e-446f-a524-d51fe1874476",
-      "ts": 1794368635064,
-      "actorId": "3d906a37-3d0d-4cfb-ba0f-145f3e3ae6f6",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Back Door Hanger"
-    },
-    {
-      "id": "dc0f1b82-a718-4e4f-b8a7-55f8ad329b10",
-      "ts": 1794368729286,
-      "actorId": "3d906a37-3d0d-4cfb-ba0f-145f3e3ae6f6",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Wreath Decorations Casa Kevin"
-    },
-    {
-      "id": "7b910daf-50f6-4c61-a3dd-dc74426397fe",
-      "ts": 1794368744127,
-      "actorId": "3d906a37-3d0d-4cfb-ba0f-145f3e3ae6f6",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Green/brown Ribbon Casa Kevin"
-    },
-    {
-      "id": "340fb222-af0c-4a72-aebd-9e3ed3d47091",
-      "ts": 1794368758368,
-      "actorId": "3d906a37-3d0d-4cfb-ba0f-145f3e3ae6f6",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Body Loofas  Casa Kevins"
-    },
-    {
-      "id": "762269d6-d0a0-46be-acbd-beed133611d1",
-      "ts": 1794494417872,
+      "id": "00d5236b-3a9b-43f8-93c7-f4312a11f50e",
+      "ts": 1796171688363,
       "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
       "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Diet Coke"
-    },
-    {
-      "id": "8236301e-a508-4444-b4af-6db12debc224",
-      "ts": 1794708299653,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Hoisin Sauce"
-    },
-    {
-      "id": "82653891-1146-481a-98b4-170ea8fd214a",
-      "ts": 1794768605819,
-      "actorId": "853a110b-7cab-4363-b8d5-734d3d80c780",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Wreath Hanger"
-    },
-    {
-      "id": "b1d57478-f8c3-45d7-bbc9-89f5e576bb5c",
-      "ts": 1794770565578,
-      "actorId": "853a110b-7cab-4363-b8d5-734d3d80c780",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Wonton"
-    },
-    {
-      "id": "efb4e5db-7a07-4db6-ab82-cf6b677caf0b",
-      "ts": 1794770566210,
-      "actorId": "853a110b-7cab-4363-b8d5-734d3d80c780",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Back Door Hanger"
-    },
-    {
-      "id": "e810d14d-bb88-4454-afeb-fb7c627cb68b",
-      "ts": 1794770566307,
-      "actorId": "853a110b-7cab-4363-b8d5-734d3d80c780",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Little Bottles"
-    },
-    {
-      "id": "3559c330-e858-4dba-8eb2-3b10d3360447",
-      "ts": 1794770581495,
-      "actorId": "853a110b-7cab-4363-b8d5-734d3d80c780",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Salt"
-    },
-    {
-      "id": "f9908c7b-35e3-40a2-a93d-bc6d580f7845",
-      "ts": 1794790079015,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
       "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
       "listName": "Groceries List",
       "action": "clearDone",
       "detail": "5 completed"
     },
     {
-      "id": "5422ee3c-1087-4877-9aa2-316757f0ac01",
-      "ts": 1794790108366,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
+      "id": "e296a795-f03e-4770-a56a-3a42621f3772",
+      "ts": 1796171691335,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
       "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
       "listName": "Groceries List",
-      "action": "add",
-      "detail": "White Vinegar"
+      "action": "delete",
+      "detail": "Wreath Decorations Casa Kevin"
     },
     {
-      "id": "d563d7a9-3384-4f52-b355-d69cbb8dc9a3",
-      "ts": 1794955857838,
+      "id": "016d9ea3-47e7-412e-be47-361199a7fb80",
+      "ts": 1796171692069,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "delete",
+      "detail": "Green/brown Ribbon Casa Kevin"
+    },
+    {
+      "id": "2032fe0d-3a73-4e32-b56b-6600595626d2",
+      "ts": 1796171720595,
       "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
       "actorName": "Guest",
       "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
       "listName": "Groceries List",
       "action": "add",
-      "detail": "Cucumber"
+      "detail": "Rotisserie"
     },
     {
-      "id": "38646cec-c9c5-45ac-ab72-8ea54924180a",
-      "ts": 1794955893597,
+      "id": "3940d453-3581-4935-9cc7-c429c308280b",
+      "ts": 1796171730612,
       "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
       "actorName": "Guest",
       "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
       "listName": "Groceries List",
       "action": "add",
-      "detail": "2 items (Brussels Sprouts, Steak)"
+      "detail": "Bread"
     },
     {
-      "id": "1f3de232-b1f4-4c24-aee9-ccaa90c1e4f6",
-      "ts": 1794957060852,
+      "id": "e2728a1f-a37c-4129-892a-a31a94cb36d7",
+      "ts": 1796171737777,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "delete",
+      "detail": "Bread"
+    },
+    {
+      "id": "2e17d110-b2f9-4eee-b713-e3035a35eafa",
+      "ts": 1796171814416,
       "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
       "actorName": "Guest",
       "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
       "listName": "Groceries List",
       "action": "add",
-      "detail": "Pizza  Sams"
+      "detail": "Sour Cream"
     },
     {
-      "id": "94f943dc-d1eb-48fe-b3c4-8c777ccb4cf6",
-      "ts": 1794957066936,
+      "id": "2d5b9738-4545-4559-be21-0584658a30c9",
+      "ts": 1796171897398,
       "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
       "actorName": "Guest",
       "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
       "listName": "Groceries List",
       "action": "add",
-      "detail": "Wings "
-    },
-    {
-      "id": "dc409f05-fac8-4876-9c30-223bd2c1b4bc",
-      "ts": 1794957084837,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Pork Belly Sams"
-    },
-    {
-      "id": "08bcb50e-59dc-4e65-8e82-13e40d810ce1",
-      "ts": 1794957099690,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Lettucs"
-    },
-    {
-      "id": "1291a0ef-12c7-4640-b8d4-a12763d861c5",
-      "ts": 1794957113805,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Eggs"
-    },
-    {
-      "id": "603b9490-f01c-49b2-9afd-b2987464fd8c",
-      "ts": 1794957125841,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Bacon"
-    },
-    {
-      "id": "ce6b3660-4921-4577-831c-dae0781024e0",
-      "ts": 1794957170664,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Hot Dogs"
-    },
-    {
-      "id": "2bce303b-438c-4081-b387-065115d43f17",
-      "ts": 1794957178301,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Hot Dog Buns"
-    },
-    {
-      "id": "d63491f6-fccb-4184-b3f2-375b66c4855f",
-      "ts": 1794957185418,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Lays"
-    },
-    {
-      "id": "5caf90d7-67dd-4bc4-ab95-c06d9dc794bf",
-      "ts": 1794957189186,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Chips Val"
-    },
-    {
-      "id": "3032809a-d035-48f0-a204-d1bb027d522b",
-      "ts": 1794957203379,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "edit",
-      "detail": "Eggs → Eggs-Sams"
-    },
-    {
-      "id": "aef4fcaa-bed6-41bf-88e3-79abdc66ce0a",
-      "ts": 1794961699181,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Water"
-    },
-    {
-      "id": "be5d33f8-c2ba-4d35-954d-cc4fe08012d6",
-      "ts": 1794962275685,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Steak"
-    },
-    {
-      "id": "d6c314cf-ad05-4b70-b809-2b44f26b8061",
-      "ts": 1794962454708,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Pork Belly Sams"
-    },
-    {
-      "id": "04d98d72-b1db-4914-8e29-db0f7b92d86d",
-      "ts": 1794962461104,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "clearDone",
-      "detail": "2 completed"
-    },
-    {
-      "id": "38369609-c4c3-4f9d-b53c-360fca7603aa",
-      "ts": 1794962466550,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Chips Val"
-    },
-    {
-      "id": "81d8b6d0-6cae-4e11-94b9-c0eec2b3effd",
-      "ts": 1794962467785,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Lays"
-    },
-    {
-      "id": "bcc4306c-a45e-4be6-8d72-5f65e1ec654f",
-      "ts": 1794962471591,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "clearDone",
-      "detail": "2 completed"
-    },
-    {
-      "id": "9ee07107-f81b-489f-8c7d-50ec0ffc6962",
-      "ts": 1794962535008,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Brussels Sprouts"
-    },
-    {
-      "id": "78422e03-d698-4785-9651-b201a8a4487b",
-      "ts": 1794963017203,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Eggs-Sams"
-    },
-    {
-      "id": "41338776-fe72-4c3b-9678-c4ae5e444bc3",
-      "ts": 1794963018206,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Hot Dogs"
-    },
-    {
-      "id": "c1aec108-1913-44d0-90d4-f7686badbf02",
-      "ts": 1794963249837,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Bacon"
-    },
-    {
-      "id": "1c84e6b7-6610-48ac-90d4-ba6780600a14",
-      "ts": 1794963252197,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Water"
-    },
-    {
-      "id": "78488a4e-4dd2-49bd-84be-5d1fa4195ce9",
-      "ts": 1794963253915,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Pizza Sams"
-    },
-    {
-      "id": "7cf8eb4a-e1c1-4d55-9d4c-eb2cbda4204a",
-      "ts": 1794963256867,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "clearDone",
-      "detail": "6 completed"
-    },
-    {
-      "id": "d8b22a65-6900-4d7e-8deb-a0bf9fb9e720",
-      "ts": 1794963259342,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Lettucs"
-    },
-    {
-      "id": "bd8c04c0-5a1d-47da-8955-9523e8a71f44",
-      "ts": 1794963259862,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "clearDone",
-      "detail": "1 completed"
-    },
-    {
-      "id": "870ffbc3-a9d1-4bcd-bcb5-465b1886f7ce",
-      "ts": 1794964741211,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "White Vinegar"
-    },
-    {
-      "id": "1f6ca4c4-ee37-40d7-910b-b5c3286babae",
-      "ts": 1794964741646,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "clearDone",
-      "detail": "1 completed"
-    },
-    {
-      "id": "2cef047b-7b96-4e77-a5cb-97c4c4784f5a",
-      "ts": 1794964741665,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "clearDone",
-      "detail": "0 completed"
-    },
-    {
-      "id": "00c36004-a3b6-4d5e-8c93-c16524abb62a",
-      "ts": 1794964742007,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "clearDone",
-      "detail": "0 completed"
-    },
-    {
-      "id": "4e91c635-7951-4b3b-8ad4-5b5eb287d190",
-      "ts": 1794965760865,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Hoisin Sauce"
-    },
-    {
-      "id": "b917c762-a4da-4a78-8056-8263106f8435",
-      "ts": 1794965859277,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Hot Dog Buns"
-    },
-    {
-      "id": "54c61cec-1ba1-4bf1-9775-d3bed9fa5b66",
-      "ts": 1794966094391,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Diet Coke"
-    },
-    {
-      "id": "481098f3-0df9-4079-b005-24283a8f3fb6",
-      "ts": 1794966893275,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Cucumber"
-    },
-    {
-      "id": "81671ed1-fea8-4927-b0e3-dac0ff537412",
-      "ts": 1794966894489,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Wings"
+      "detail": "Ava’s Food"
     }
   ],
-  "_savedAt": 1794966894640
+  "_savedAt": 1796171897548
 }
