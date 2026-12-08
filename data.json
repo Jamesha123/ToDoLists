@@ -109,6 +109,38 @@
           "createdAt": 1796773417959,
           "category": "protein",
           "qty": null
+        },
+        {
+          "id": "a1eba3ef-a84b-41da-979c-6b58c16084bb",
+          "text": "Heavy Cream",
+          "done": false,
+          "createdAt": 1796773975462,
+          "category": "c-dairy",
+          "qty": null
+        },
+        {
+          "id": "28d6ae6b-67ed-46cc-8e43-f7e784e0b7df",
+          "text": "Limes",
+          "done": false,
+          "createdAt": 1796773982503,
+          "category": "produce",
+          "qty": null
+        },
+        {
+          "id": "b6b07b7b-a8f1-495f-a81c-2b1e7299fde9",
+          "text": "Kale",
+          "done": false,
+          "createdAt": 1796774052370,
+          "category": "produce",
+          "qty": null
+        },
+        {
+          "id": "3b65117d-56a3-4106-8442-43ed8bf98fec",
+          "text": "Hot Italian Sausage",
+          "done": false,
+          "createdAt": 1796774080452,
+          "category": "protein",
+          "qty": null
         }
       ],
       "customCategories": [
@@ -2150,7 +2182,47 @@
       "listName": "Groceries List",
       "action": "add",
       "detail": "Chicken"
+    },
+    {
+      "id": "1f37b01b-dbb2-4486-ad70-0bed3123d23e",
+      "ts": 1796773975462,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Heavy Cream"
+    },
+    {
+      "id": "3920e443-7c4b-4c5c-9db0-457f7def2ba2",
+      "ts": 1796773982503,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Limes"
+    },
+    {
+      "id": "fbecb064-920c-4c31-be6e-b870486d3b5e",
+      "ts": 1796774052370,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Kale"
+    },
+    {
+      "id": "50ec48db-a20b-474f-8f82-3786574a032c",
+      "ts": 1796774080452,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Hot Italian Sausage"
     }
   ],
-  "_savedAt": 1796773418110
+  "_savedAt": 1796774080602
 }
