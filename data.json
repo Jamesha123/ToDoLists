@@ -23,27 +23,67 @@
           "qty": null
         },
         {
-          "id": "4eab96e8-d113-41d8-972f-67d4af1ee8c3",
-          "text": "Rotisserie",
+          "id": "7aa84671-3862-4e7e-915e-f685b8d46254",
+          "text": "Corn",
           "done": false,
-          "createdAt": 1796171720595,
+          "createdAt": 1796773048140,
+          "category": "pantry",
+          "qty": null
+        },
+        {
+          "id": "5baed680-f4e1-4fc2-92a3-47193dfbaa32",
+          "text": "Meat",
+          "done": false,
+          "createdAt": 1796773061940,
           "category": "protein",
           "qty": null
         },
         {
-          "id": "0017f6bf-3fc4-4822-a997-3a7e253363f5",
-          "text": "Sour Cream",
+          "id": "c53526dd-9ea6-4d38-af67-b77594e4603d",
+          "text": "Mexican Mix",
           "done": false,
-          "createdAt": 1796171814416,
+          "createdAt": 1796773084730,
           "category": "c-dairy",
           "qty": null
         },
         {
-          "id": "fd0412c7-5929-424c-aa8b-cd292f378b8e",
-          "text": "Ava’s Food",
+          "id": "bca5dc1f-7736-4740-a15f-88a311fef539",
+          "text": "Tortilla Chips",
           "done": false,
-          "createdAt": 1796171897398,
-          "category": "ava",
+          "createdAt": 1796773122903,
+          "category": "snacks",
+          "qty": null
+        },
+        {
+          "id": "8879d7ae-fe20-4582-abb9-8f684422359e",
+          "text": "Milanesa",
+          "done": false,
+          "createdAt": 1796773169387,
+          "category": "protein",
+          "qty": null
+        },
+        {
+          "id": "48414d7f-7d32-4d0d-9e7c-0350c88824a9",
+          "text": "Onions",
+          "done": false,
+          "createdAt": 1796773201039,
+          "category": "produce",
+          "qty": null
+        },
+        {
+          "id": "ae677424-fac1-454e-b9c0-9debb3fc7731",
+          "text": "Acocado",
+          "done": false,
+          "createdAt": 1796773261777,
+          "category": "produce",
+          "qty": null
+        },
+        {
+          "id": "87a044e3-4406-4723-b8d2-332f2e0912e6",
+          "text": "Cucumber",
+          "done": false,
+          "createdAt": 1796773266095,
+          "category": "produce",
           "qty": null
         }
       ],
@@ -1946,7 +1986,117 @@
       "listName": "Groceries List",
       "action": "add",
       "detail": "Ava’s Food"
+    },
+    {
+      "id": "3f447bbc-14d9-4275-ac10-74f74452a5ef",
+      "ts": 1796772982294,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "delete",
+      "detail": "Rotisserie"
+    },
+    {
+      "id": "334a80a3-dcc5-4096-a2c7-4c1eba5b4dd6",
+      "ts": 1796772984673,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "delete",
+      "detail": "Ava’s Food"
+    },
+    {
+      "id": "f03dbd41-4b39-47c7-81da-9c22135346d2",
+      "ts": 1796772985686,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "delete",
+      "detail": "Sour Cream"
+    },
+    {
+      "id": "17d23813-9db0-48d0-a933-267933effe32",
+      "ts": 1796773048140,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Corn"
+    },
+    {
+      "id": "cfaaac3a-574a-41ef-a348-f5ab880f6aec",
+      "ts": 1796773061940,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Meat"
+    },
+    {
+      "id": "23e876fd-457c-46f3-b440-d4940c9e5c9f",
+      "ts": 1796773084730,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Mexican Mix"
+    },
+    {
+      "id": "a437e011-940f-4dc7-bc98-ea600b10ca7d",
+      "ts": 1796773122903,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Tortilla Chips"
+    },
+    {
+      "id": "b1789268-49ae-4f2b-ad57-2ca2553f544a",
+      "ts": 1796773169387,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Milanesa"
+    },
+    {
+      "id": "d7a5f8f5-6c37-454c-bfc3-f5aa4c64f0f6",
+      "ts": 1796773201039,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Onions"
+    },
+    {
+      "id": "ab723922-e6c5-4246-aaee-b0da10a46931",
+      "ts": 1796773261777,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Acocado"
+    },
+    {
+      "id": "2c4e5421-72e3-4bc9-9bb3-f218c852518c",
+      "ts": 1796773266095,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Cucumber"
     }
   ],
-  "_savedAt": 1796171897548
+  "_savedAt": 1796773266244
 }
