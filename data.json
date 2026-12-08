@@ -85,6 +85,30 @@
           "createdAt": 1796773266095,
           "category": "produce",
           "qty": null
+        },
+        {
+          "id": "1fe8b578-bd72-409a-8805-85e1f2a9c07e",
+          "text": "Spiral Pasta",
+          "done": false,
+          "createdAt": 1796773370161,
+          "category": "c-noodles",
+          "qty": null
+        },
+        {
+          "id": "bf5669a8-4e0a-4cab-ae68-cd78b7c3084f",
+          "text": "Parmesan Cheese",
+          "done": false,
+          "createdAt": 1796773382192,
+          "category": "c-dairy",
+          "qty": null
+        },
+        {
+          "id": "cd6bd24f-506f-4500-bc3b-2e4d7ad97feb",
+          "text": "Chicken",
+          "done": false,
+          "createdAt": 1796773417959,
+          "category": "protein",
+          "qty": null
         }
       ],
       "customCategories": [
@@ -2096,7 +2120,37 @@
       "listName": "Groceries List",
       "action": "add",
       "detail": "Cucumber"
+    },
+    {
+      "id": "255209e5-9fb4-4fdb-97cc-ef4bd8f06116",
+      "ts": 1796773370161,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Spiral Pasta"
+    },
+    {
+      "id": "fded40cc-c768-41e8-b332-4cab7aea45b5",
+      "ts": 1796773382192,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Parmesan Cheese"
+    },
+    {
+      "id": "25354401-2a2f-4594-ad59-4847fcae9e50",
+      "ts": 1796773417959,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Chicken"
     }
   ],
-  "_savedAt": 1796773266244
+  "_savedAt": 1796773418110
 }
