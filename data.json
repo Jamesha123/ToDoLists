@@ -49,7 +49,7 @@
         {
           "id": "bca5dc1f-7736-4740-a15f-88a311fef539",
           "text": "Tortilla Chips",
-          "done": false,
+          "done": true,
           "createdAt": 1796773122903,
           "category": "snacks",
           "qty": null
@@ -57,7 +57,7 @@
         {
           "id": "8879d7ae-fe20-4582-abb9-8f684422359e",
           "text": "Milanesa",
-          "done": false,
+          "done": true,
           "createdAt": 1796773169387,
           "category": "protein",
           "qty": null
@@ -65,7 +65,7 @@
         {
           "id": "48414d7f-7d32-4d0d-9e7c-0350c88824a9",
           "text": "Onions",
-          "done": false,
+          "done": true,
           "createdAt": 1796773201039,
           "category": "produce",
           "qty": null
@@ -105,7 +105,7 @@
         {
           "id": "cd6bd24f-506f-4500-bc3b-2e4d7ad97feb",
           "text": "Chicken",
-          "done": false,
+          "done": true,
           "createdAt": 1796773417959,
           "category": "protein",
           "qty": null
@@ -121,7 +121,7 @@
         {
           "id": "28d6ae6b-67ed-46cc-8e43-f7e784e0b7df",
           "text": "Limes",
-          "done": false,
+          "done": true,
           "createdAt": 1796773982503,
           "category": "produce",
           "qty": null
@@ -129,7 +129,7 @@
         {
           "id": "b6b07b7b-a8f1-495f-a81c-2b1e7299fde9",
           "text": "Kale",
-          "done": false,
+          "done": true,
           "createdAt": 1796774052370,
           "category": "produce",
           "qty": null
@@ -2162,7 +2162,67 @@
       "listName": "Groceries List",
       "action": "check",
       "detail": "Cucumber"
+    },
+    {
+      "id": "689474b0-1f11-4b82-9137-8bd71f34fc6f",
+      "ts": 1796777194832,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Onions"
+    },
+    {
+      "id": "2e5a6558-6dd0-481d-b709-d030272bc32a",
+      "ts": 1796777195554,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Limes"
+    },
+    {
+      "id": "fe7eeedf-3775-4025-952b-a829a023b17a",
+      "ts": 1796777195810,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Kale"
+    },
+    {
+      "id": "b34e017a-fd03-411f-8171-fa437fea7532",
+      "ts": 1796777237227,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Tortilla Chips"
+    },
+    {
+      "id": "efb8eb65-d126-4b7c-8328-4ca457f92b28",
+      "ts": 1796777288108,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Milanesa"
+    },
+    {
+      "id": "16e6533f-bcbb-413d-a509-c88dc93d5958",
+      "ts": 1796777323106,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Chicken"
     }
   ],
-  "_savedAt": 1796776947551
+  "_savedAt": 1796777323257
 }
