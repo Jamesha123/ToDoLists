@@ -25,7 +25,7 @@
         {
           "id": "7aa84671-3862-4e7e-915e-f685b8d46254",
           "text": "Corn",
-          "done": false,
+          "done": true,
           "createdAt": 1796773048140,
           "category": "pantry",
           "qty": null
@@ -39,107 +39,11 @@
           "qty": null
         },
         {
-          "id": "c53526dd-9ea6-4d38-af67-b77594e4603d",
-          "text": "Mexican Mix",
-          "done": false,
-          "createdAt": 1796773084730,
-          "category": "c-dairy",
-          "qty": null
-        },
-        {
-          "id": "bca5dc1f-7736-4740-a15f-88a311fef539",
-          "text": "Tortilla Chips",
-          "done": true,
-          "createdAt": 1796773122903,
-          "category": "snacks",
-          "qty": null
-        },
-        {
-          "id": "8879d7ae-fe20-4582-abb9-8f684422359e",
-          "text": "Milanesa",
-          "done": true,
-          "createdAt": 1796773169387,
-          "category": "protein",
-          "qty": null
-        },
-        {
-          "id": "48414d7f-7d32-4d0d-9e7c-0350c88824a9",
-          "text": "Onions",
-          "done": true,
-          "createdAt": 1796773201039,
-          "category": "produce",
-          "qty": null
-        },
-        {
-          "id": "ae677424-fac1-454e-b9c0-9debb3fc7731",
-          "text": "Acocado",
-          "done": true,
-          "createdAt": 1796773261777,
-          "category": "produce",
-          "qty": null
-        },
-        {
-          "id": "87a044e3-4406-4723-b8d2-332f2e0912e6",
-          "text": "Cucumber",
-          "done": true,
-          "createdAt": 1796773266095,
-          "category": "produce",
-          "qty": null
-        },
-        {
-          "id": "1fe8b578-bd72-409a-8805-85e1f2a9c07e",
-          "text": "Spiral Pasta",
-          "done": false,
-          "createdAt": 1796773370161,
-          "category": "c-noodles",
-          "qty": null
-        },
-        {
-          "id": "bf5669a8-4e0a-4cab-ae68-cd78b7c3084f",
-          "text": "Parmesan Cheese",
-          "done": false,
-          "createdAt": 1796773382192,
-          "category": "c-dairy",
-          "qty": null
-        },
-        {
-          "id": "cd6bd24f-506f-4500-bc3b-2e4d7ad97feb",
-          "text": "Chicken",
-          "done": true,
-          "createdAt": 1796773417959,
-          "category": "protein",
-          "qty": null
-        },
-        {
           "id": "a1eba3ef-a84b-41da-979c-6b58c16084bb",
           "text": "Heavy Cream",
           "done": false,
           "createdAt": 1796773975462,
           "category": "c-dairy",
-          "qty": null
-        },
-        {
-          "id": "28d6ae6b-67ed-46cc-8e43-f7e784e0b7df",
-          "text": "Limes",
-          "done": true,
-          "createdAt": 1796773982503,
-          "category": "produce",
-          "qty": null
-        },
-        {
-          "id": "b6b07b7b-a8f1-495f-a81c-2b1e7299fde9",
-          "text": "Kale",
-          "done": true,
-          "createdAt": 1796774052370,
-          "category": "produce",
-          "qty": null
-        },
-        {
-          "id": "3b65117d-56a3-4106-8442-43ed8bf98fec",
-          "text": "Hot Italian Sausage",
-          "done": false,
-          "createdAt": 1796774080452,
-          "category": "protein",
           "qty": null
         }
       ],
@@ -934,6 +838,54 @@
         "name": "Wings",
         "category": "c-frozen",
         "label": "Frozen"
+      },
+      {
+        "key": "mexican mix",
+        "name": "Mexican Mix",
+        "category": "c-dairy",
+        "label": "Dairy"
+      },
+      {
+        "key": "tortilla chip",
+        "name": "Tortilla Chips",
+        "category": "snacks",
+        "label": "Snacks"
+      },
+      {
+        "key": "onion",
+        "name": "Onions",
+        "category": "produce",
+        "label": "Produce"
+      },
+      {
+        "key": "acocado",
+        "name": "Acocado",
+        "category": "produce",
+        "label": "Produce"
+      },
+      {
+        "key": "spiral pasta",
+        "name": "Spiral Pasta",
+        "category": "c-noodles",
+        "label": "Noodles"
+      },
+      {
+        "key": "chicken",
+        "name": "Chicken",
+        "category": "protein",
+        "label": "Protein"
+      },
+      {
+        "key": "kale",
+        "name": "Kale",
+        "category": "produce",
+        "label": "Produce"
+      },
+      {
+        "key": "hot italian sausage",
+        "name": "Hot Italian Sausage",
+        "category": "protein",
+        "label": "Protein"
       }
     ]
   },
@@ -2222,7 +2174,67 @@
       "listName": "Groceries List",
       "action": "check",
       "detail": "Chicken"
+    },
+    {
+      "id": "e03362aa-594c-4d39-b913-d204459987b3",
+      "ts": 1796777484999,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Parmesan Cheese"
+    },
+    {
+      "id": "52d36587-4b32-40b8-bf56-593e5cc27e51",
+      "ts": 1796777485932,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Mexican Mix"
+    },
+    {
+      "id": "c55d50ee-9060-471c-b45e-210914b4c505",
+      "ts": 1796777490471,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Hot Italian Sausage"
+    },
+    {
+      "id": "facad0f7-4ea9-4404-ad1a-6611c49d2537",
+      "ts": 1796777564564,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Spiral Pasta"
+    },
+    {
+      "id": "154238fc-8e9b-450a-b32c-698e03ac53f9",
+      "ts": 1796777566893,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "clearDone",
+      "detail": "12 completed"
+    },
+    {
+      "id": "f0c0d176-ff95-4ded-9041-82035aa0312b",
+      "ts": 1796777616546,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Corn"
     }
   ],
-  "_savedAt": 1796777323257
+  "_savedAt": 1796777616696
 }
