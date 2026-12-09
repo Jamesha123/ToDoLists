@@ -73,7 +73,7 @@
         {
           "id": "ae677424-fac1-454e-b9c0-9debb3fc7731",
           "text": "Acocado",
-          "done": false,
+          "done": true,
           "createdAt": 1796773261777,
           "category": "produce",
           "qty": null
@@ -81,7 +81,7 @@
         {
           "id": "87a044e3-4406-4723-b8d2-332f2e0912e6",
           "text": "Cucumber",
-          "done": false,
+          "done": true,
           "createdAt": 1796773266095,
           "category": "produce",
           "qty": null
@@ -1964,86 +1964,6 @@
   ],
   "activity": [
     {
-      "id": "00d5236b-3a9b-43f8-93c7-f4312a11f50e",
-      "ts": 1796171688363,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "clearDone",
-      "detail": "5 completed"
-    },
-    {
-      "id": "e296a795-f03e-4770-a56a-3a42621f3772",
-      "ts": 1796171691335,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "delete",
-      "detail": "Wreath Decorations Casa Kevin"
-    },
-    {
-      "id": "016d9ea3-47e7-412e-be47-361199a7fb80",
-      "ts": 1796171692069,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "delete",
-      "detail": "Green/brown Ribbon Casa Kevin"
-    },
-    {
-      "id": "2032fe0d-3a73-4e32-b56b-6600595626d2",
-      "ts": 1796171720595,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Rotisserie"
-    },
-    {
-      "id": "3940d453-3581-4935-9cc7-c429c308280b",
-      "ts": 1796171730612,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Bread"
-    },
-    {
-      "id": "e2728a1f-a37c-4129-892a-a31a94cb36d7",
-      "ts": 1796171737777,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "delete",
-      "detail": "Bread"
-    },
-    {
-      "id": "2e17d110-b2f9-4eee-b713-e3035a35eafa",
-      "ts": 1796171814416,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Sour Cream"
-    },
-    {
-      "id": "2d5b9738-4545-4559-be21-0584658a30c9",
-      "ts": 1796171897398,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Ava’s Food"
-    },
-    {
       "id": "3f447bbc-14d9-4275-ac10-74f74452a5ef",
       "ts": 1796772982294,
       "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
@@ -2222,7 +2142,27 @@
       "listName": "Groceries List",
       "action": "add",
       "detail": "Hot Italian Sausage"
+    },
+    {
+      "id": "72b976cc-ded0-43c4-be49-4e5d88640460",
+      "ts": 1796776946848,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Acocado"
+    },
+    {
+      "id": "10158b0b-c0a9-4b3b-ac2e-11a2a63486b7",
+      "ts": 1796776947402,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "check",
+      "detail": "Cucumber"
     }
   ],
-  "_savedAt": 1796774080602
+  "_savedAt": 1796776947551
 }
