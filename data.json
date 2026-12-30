@@ -23,27 +23,19 @@
           "qty": null
         },
         {
-          "id": "7aa84671-3862-4e7e-915e-f685b8d46254",
-          "text": "Corn",
-          "done": true,
-          "createdAt": 1796773048140,
+          "id": "b5e63ff2-3fc8-4d83-aafc-1d1ac93a8ffd",
+          "text": "Ziplock Bags",
+          "done": false,
+          "createdAt": 1798657942092,
           "category": "pantry",
           "qty": null
         },
         {
-          "id": "5baed680-f4e1-4fc2-92a3-47193dfbaa32",
-          "text": "Meat",
+          "id": "19420ff3-91f6-4bea-b00d-7b2cfad0322e",
+          "text": "Floss Picks Dollar Tree",
           "done": false,
-          "createdAt": 1796773061940,
-          "category": "protein",
-          "qty": null
-        },
-        {
-          "id": "a1eba3ef-a84b-41da-979c-6b58c16084bb",
-          "text": "Heavy Cream",
-          "done": false,
-          "createdAt": 1796773975462,
-          "category": "c-dairy",
+          "createdAt": 1798657959002,
+          "category": "personal",
           "qty": null
         }
       ],
@@ -1916,325 +1908,55 @@
   ],
   "activity": [
     {
-      "id": "3f447bbc-14d9-4275-ac10-74f74452a5ef",
-      "ts": 1796772982294,
+      "id": "236d54c9-7939-4935-a150-e2a1e7f22343",
+      "ts": 1798657924493,
       "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
       "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "delete",
-      "detail": "Rotisserie"
-    },
-    {
-      "id": "334a80a3-dcc5-4096-a2c7-4c1eba5b4dd6",
-      "ts": 1796772984673,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "delete",
-      "detail": "Ava’s Food"
-    },
-    {
-      "id": "f03dbd41-4b39-47c7-81da-9c22135346d2",
-      "ts": 1796772985686,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "delete",
-      "detail": "Sour Cream"
-    },
-    {
-      "id": "17d23813-9db0-48d0-a933-267933effe32",
-      "ts": 1796773048140,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Corn"
-    },
-    {
-      "id": "cfaaac3a-574a-41ef-a348-f5ab880f6aec",
-      "ts": 1796773061940,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Meat"
-    },
-    {
-      "id": "23e876fd-457c-46f3-b440-d4940c9e5c9f",
-      "ts": 1796773084730,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Mexican Mix"
-    },
-    {
-      "id": "a437e011-940f-4dc7-bc98-ea600b10ca7d",
-      "ts": 1796773122903,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Tortilla Chips"
-    },
-    {
-      "id": "b1789268-49ae-4f2b-ad57-2ca2553f544a",
-      "ts": 1796773169387,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Milanesa"
-    },
-    {
-      "id": "d7a5f8f5-6c37-454c-bfc3-f5aa4c64f0f6",
-      "ts": 1796773201039,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Onions"
-    },
-    {
-      "id": "ab723922-e6c5-4246-aaee-b0da10a46931",
-      "ts": 1796773261777,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Acocado"
-    },
-    {
-      "id": "2c4e5421-72e3-4bc9-9bb3-f218c852518c",
-      "ts": 1796773266095,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Cucumber"
-    },
-    {
-      "id": "255209e5-9fb4-4fdb-97cc-ef4bd8f06116",
-      "ts": 1796773370161,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Spiral Pasta"
-    },
-    {
-      "id": "fded40cc-c768-41e8-b332-4cab7aea45b5",
-      "ts": 1796773382192,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Parmesan Cheese"
-    },
-    {
-      "id": "25354401-2a2f-4594-ad59-4847fcae9e50",
-      "ts": 1796773417959,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Chicken"
-    },
-    {
-      "id": "1f37b01b-dbb2-4486-ad70-0bed3123d23e",
-      "ts": 1796773975462,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Heavy Cream"
-    },
-    {
-      "id": "3920e443-7c4b-4c5c-9db0-457f7def2ba2",
-      "ts": 1796773982503,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Limes"
-    },
-    {
-      "id": "fbecb064-920c-4c31-be6e-b870486d3b5e",
-      "ts": 1796774052370,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Kale"
-    },
-    {
-      "id": "50ec48db-a20b-474f-8f82-3786574a032c",
-      "ts": 1796774080452,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "add",
-      "detail": "Hot Italian Sausage"
-    },
-    {
-      "id": "72b976cc-ded0-43c4-be49-4e5d88640460",
-      "ts": 1796776946848,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Acocado"
-    },
-    {
-      "id": "10158b0b-c0a9-4b3b-ac2e-11a2a63486b7",
-      "ts": 1796776947402,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Cucumber"
-    },
-    {
-      "id": "689474b0-1f11-4b82-9137-8bd71f34fc6f",
-      "ts": 1796777194832,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Onions"
-    },
-    {
-      "id": "2e5a6558-6dd0-481d-b709-d030272bc32a",
-      "ts": 1796777195554,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Limes"
-    },
-    {
-      "id": "fe7eeedf-3775-4025-952b-a829a023b17a",
-      "ts": 1796777195810,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Kale"
-    },
-    {
-      "id": "b34e017a-fd03-411f-8171-fa437fea7532",
-      "ts": 1796777237227,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Tortilla Chips"
-    },
-    {
-      "id": "efb8eb65-d126-4b7c-8328-4ca457f92b28",
-      "ts": 1796777288108,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Milanesa"
-    },
-    {
-      "id": "16e6533f-bcbb-413d-a509-c88dc93d5958",
-      "ts": 1796777323106,
-      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
-      "actorName": "Guest",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Chicken"
-    },
-    {
-      "id": "e03362aa-594c-4d39-b913-d204459987b3",
-      "ts": 1796777484999,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Parmesan Cheese"
-    },
-    {
-      "id": "52d36587-4b32-40b8-bf56-593e5cc27e51",
-      "ts": 1796777485932,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Mexican Mix"
-    },
-    {
-      "id": "c55d50ee-9060-471c-b45e-210914b4c505",
-      "ts": 1796777490471,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Hot Italian Sausage"
-    },
-    {
-      "id": "facad0f7-4ea9-4404-ad1a-6611c49d2537",
-      "ts": 1796777564564,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
-      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
-      "listName": "Groceries List",
-      "action": "check",
-      "detail": "Spiral Pasta"
-    },
-    {
-      "id": "154238fc-8e9b-450a-b32c-698e03ac53f9",
-      "ts": 1796777566893,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
       "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
       "listName": "Groceries List",
       "action": "clearDone",
-      "detail": "12 completed"
+      "detail": "1 completed"
     },
     {
-      "id": "f0c0d176-ff95-4ded-9041-82035aa0312b",
-      "ts": 1796777616546,
-      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
-      "actorName": "James",
+      "id": "ff9edc14-c3b9-49fb-8537-df2e2b0bc8b1",
+      "ts": 1798657929259,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
       "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
       "listName": "Groceries List",
-      "action": "check",
-      "detail": "Corn"
+      "action": "delete",
+      "detail": "Meat"
+    },
+    {
+      "id": "5b2abc04-5a41-4c31-a976-8d6f7cbb763a",
+      "ts": 1798657930271,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "delete",
+      "detail": "Heavy Cream"
+    },
+    {
+      "id": "c7bb3f8b-a115-467a-bbc1-832c6b7a6a75",
+      "ts": 1798657942092,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Ziplock Bags"
+    },
+    {
+      "id": "c6459930-c344-4f9a-938b-fbd986fd217b",
+      "ts": 1798657959002,
+      "actorId": "a3cee240-5015-4496-a14c-73310e7cec09",
+      "actorName": "Guest",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "Floss Picks Dollar Tree"
     }
   ],
-  "_savedAt": 1796777616696
+  "_savedAt": 1798657959153
 }
