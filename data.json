@@ -37,6 +37,22 @@
           "createdAt": 1798657959002,
           "category": "personal",
           "qty": null
+        },
+        {
+          "id": "c5defc5c-5d0a-413e-8c54-5699c4fa9fd4",
+          "text": "Chicken Buillon",
+          "done": false,
+          "createdAt": 1798844459286,
+          "category": "condiments",
+          "qty": null
+        },
+        {
+          "id": "0d7da13f-720e-429d-b5b4-a0c8930e5cf9",
+          "text": "Condensed Milk",
+          "done": false,
+          "createdAt": 1798844459287,
+          "category": "bakery",
+          "qty": null
         }
       ],
       "customCategories": [
@@ -1956,7 +1972,17 @@
       "listName": "Groceries List",
       "action": "add",
       "detail": "Floss Picks Dollar Tree"
+    },
+    {
+      "id": "4b79e10d-c291-4f17-87b5-6cf969cbe27a",
+      "ts": 1798844459287,
+      "actorId": "f3c33bde-01ab-4719-963e-f2ef71c2c997",
+      "actorName": "James",
+      "listId": "6017c8c5-767f-44cf-9a24-3aaf94b9e1b8",
+      "listName": "Groceries List",
+      "action": "add",
+      "detail": "2 items (Chicken Buillon, Condensed Milk)"
     }
   ],
-  "_savedAt": 1798657959153
+  "_savedAt": 1798844459438
 }
